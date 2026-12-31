@@ -1,0 +1,7 @@
+.git
+.env*
+*.safetensors
+**/*.png
+**/*.jpg
+request.json
+.venv

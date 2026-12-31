@@ -1,0 +1,8 @@
+.env*
+*.safetensors
+*.png
+*.jpg
+*.jpeg
+request.json
+__pycache__/
+.venv/
